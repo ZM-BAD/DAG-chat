@@ -51,13 +51,9 @@
     },
     {
       "description": "Node.js version",
-      "matchManagers": ["node"],
+      "matchManagers": ["npm"],
+      "matchDatasources": ["node-version"],
       "groupName": "Node.js"
-    },
-    {
-      "description": "Hold TypeScript below 7 until typescript-eslint peers allow it",
-      "matchPackageNames": ["typescript"],
-      "allowedVersions": "<7"
     }
   ],
   "minimumReleaseAge": "60 days",
