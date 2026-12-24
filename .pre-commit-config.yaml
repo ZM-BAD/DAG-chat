@@ -62,12 +62,12 @@ repos:
         pass_filenames: false
         files: ^backend/.*\.py$
 
-      - id: eslint-frontend
-        name: eslint (frontend)
-        entry: bash -c 'cd frontend && npm run lint -- --fix'
+      - id: oxlint-frontend
+        name: oxlint (frontend)
+        entry: bash -c 'cd frontend && npm run lint:fix'
         language: system
         pass_filenames: false
-        files: ^(frontend/).*\.(ts|tsx|js|jsx)$
+        files: ^(frontend/)(.*\.(ts|tsx|js|jsx)|\.oxlintrc\.json|scripts/check-jsx-i18n\.mjs)$
 
       - id: prettier-frontend
         name: prettier (frontend)
@@ -85,7 +85,7 @@ repos:
 
       - id: typescript-frontend
         name: typescript (frontend)
-        entry: bash -c 'cd frontend && npx tsc --noEmit && npx tsc -p tsconfig.node.json --noEmit'
+        entry: bash -c 'cd frontend && npm run typecheck'
         language: system
         pass_filenames: false
         files: ^(frontend/)(.*\.(ts|tsx)|tsconfig.*\.json)$

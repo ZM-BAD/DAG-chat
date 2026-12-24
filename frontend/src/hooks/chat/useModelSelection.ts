@@ -39,7 +39,7 @@ export const useModelSelection = (): UseModelSelectionReturn => {
       const response = await axios.get<ModelsResponse>(
         buildApiUrl(API_ENDPOINTS.GET_MODELS),
       );
-      // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+      // oxlint-disable-next-line typescript/no-unnecessary-condition
       if (response.data.models && response.data.models.length > 0) {
         const models = response.data.models
           .filter((model: ApiModel) => model.available !== false)

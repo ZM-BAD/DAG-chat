@@ -56,7 +56,7 @@ export const ToastProvider: FC<{ children: ReactNode }> = ({ children }) => {
   );
 };
 
-// eslint-disable-next-line react-refresh/only-export-components
+// oxlint-disable-next-line react/only-export-components
 export const useToast = () => {
   const context = useContext(ToastContext);
   if (context === undefined) {

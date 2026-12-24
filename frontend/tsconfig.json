@@ -1,10 +1,10 @@
 {
   "compilerOptions": {
-    // Target ESNext (TypeScript 6). The runtime/emit target is controlled separately by
+    // Target ESNext (TypeScript 7.1). The runtime/emit target is controlled separately by
     // Vite's build.target in vite.config.ts (this project uses noEmit). See specs/230-frontend-typescript-toolchain.md.
     "target": "ESNext",
     "lib": ["dom", "ESNext"],
-    // @types packages are no longer auto-discovered in TypeScript 6 (default `types: []`).
+    // @types packages are not auto-discovered in TypeScript 7 (default `types: []`).
     // Declared explicitly to lock the behavior and speed up type-checking; add entries
     // here only if ambient globals (e.g. "node") are needed. See specs/230-frontend-typescript-toolchain.md.
     "types": [],

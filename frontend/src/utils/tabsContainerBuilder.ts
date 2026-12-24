@@ -65,7 +65,7 @@ export function buildTabsContainers(dag: Dag): TabsContainerBuildResult {
           if (!map.has(userNode.id)) {
             map.set(userNode.id, []);
           }
-          // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+          // oxlint-disable-next-line typescript/no-non-null-assertion
           map.get(userNode.id)!.push(containerId);
         });
 
@@ -73,7 +73,7 @@ export function buildTabsContainers(dag: Dag): TabsContainerBuildResult {
         if (!map.has(node.id)) {
           map.set(node.id, []);
         }
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+        // oxlint-disable-next-line typescript/no-non-null-assertion
         map.get(node.id)!.push(containerId);
       }
     }
@@ -107,7 +107,7 @@ export function buildTabsContainers(dag: Dag): TabsContainerBuildResult {
           if (!map.has(assistantNode.id)) {
             map.set(assistantNode.id, []);
           }
-          // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+          // oxlint-disable-next-line typescript/no-non-null-assertion
           map.get(assistantNode.id)!.push(containerId);
         });
 
@@ -115,7 +115,7 @@ export function buildTabsContainers(dag: Dag): TabsContainerBuildResult {
         if (!map.has(node.id)) {
           map.set(node.id, []);
         }
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+        // oxlint-disable-next-line typescript/no-non-null-assertion
         map.get(node.id)!.push(containerId);
       }
     }

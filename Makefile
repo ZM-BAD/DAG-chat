@@ -60,7 +60,7 @@ lint: ## Run backend and frontend linters
 
 typecheck: ## Run Python and TypeScript type checks
 	.venv/bin/mypy backend
-	cd frontend && npx tsc --noEmit && npx tsc -p tsconfig.node.json --noEmit
+	cd frontend && npm run typecheck
 
 format: ## Run all formatters
 	.venv/bin/ruff format backend/

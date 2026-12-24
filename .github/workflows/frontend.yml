@@ -30,16 +30,14 @@ jobs:
       - name: Check i18n key sync
         run: npm run i18n:check
 
-      - name: Run ESLint
+      - name: Run Oxlint
         run: npm run lint
 
       - name: Check Prettier formatting
         run: npx prettier --check "src/**/*.{ts,tsx,js,jsx,json,css}" vite.config.ts tsconfig.json tsconfig.node.json
 
       - name: TypeScript type check
-        run: |
-          npx tsc --noEmit
-          npx tsc -p tsconfig.node.json --noEmit
+        run: npm run typecheck
 
   test:
     runs-on: ubuntu-latest

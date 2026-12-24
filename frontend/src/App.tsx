@@ -125,6 +125,10 @@ function AppContent() {
 
   const currentTitle = getCurrentDialogueTitle(currentDialogueId);
 
+  // Copyright year should reflect the current year on each render.
+  // oxlint-disable-next-line react/purity
+  const copyrightYear = new Date().getFullYear();
+
   return (
     <div className="app">
       <Sidebar
@@ -203,7 +207,7 @@ function AppContent() {
         <footer
           className={`footer-wrapper ${sidebarCollapsed ? 'sidebar-collapsed' : ''}`}
         >
-          <p>© {new Date().getFullYear()} DAG-chat. All Rights Reserved.</p>
+          <p>© {copyrightYear} DAG-chat. All Rights Reserved.</p>
         </footer>
       </div>
     </div>

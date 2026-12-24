@@ -174,7 +174,7 @@ const Sidebar: FC<SidebarProps> = ({
       };
     }
     return undefined;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react/exhaustive-deps
   }, [currentPage, loadingMore, hasMore]);
 
   // 处理对话选择

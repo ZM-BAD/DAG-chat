@@ -246,7 +246,7 @@ export const useChatMessages = ({
       setMessages([]);
       setMessagesDialogueId(null);
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react/exhaustive-deps
   }, [currentDialogueId]);
 
   // 切换思考内容的展开/折叠状态
@@ -274,7 +274,7 @@ export const useChatMessages = ({
       document.body.appendChild(textArea);
       textArea.select();
       try {
-        // eslint-disable-next-line @typescript-eslint/no-deprecated
+        // oxlint-disable-next-line typescript/no-deprecated
         document.execCommand('copy');
         toast.showToast(t('chat.copySuccess'), 'success', 2000);
       } catch (err) {

@@ -207,13 +207,13 @@ function handleNormalQuestion(
         if (!newTabsMap.has(userNode.id)) {
           newTabsMap.set(userNode.id, []);
         }
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+        // oxlint-disable-next-line typescript/no-non-null-assertion
         newTabsMap.get(userNode.id)!.push(newContainer.id);
       });
       if (!newTabsMap.has(lastAssistant.id)) {
         newTabsMap.set(lastAssistant.id, []);
       }
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+      // oxlint-disable-next-line typescript/no-non-null-assertion
       newTabsMap.get(lastAssistant.id)!.push(newContainer.id);
     } else if (existingContainer) {
       // 已经存在 container, 更新 userMessages 和 activeTab
@@ -333,13 +333,13 @@ function handleBranchQuestion(
         if (!newTabsMap.has(userNode.id)) {
           newTabsMap.set(userNode.id, []);
         }
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+        // oxlint-disable-next-line typescript/no-non-null-assertion
         newTabsMap.get(userNode.id)!.push(newContainer.id);
       });
       if (!newTabsMap.has(parentAssistant.id)) {
         newTabsMap.set(parentAssistant.id, []);
       }
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+      // oxlint-disable-next-line typescript/no-non-null-assertion
       newTabsMap.get(parentAssistant.id)!.push(newContainer.id);
     } else if (existingUserChildren.length >= 2 && existingContainer) {
       // 已经存在 >= 2 个 children, 更新现有 container
@@ -375,13 +375,13 @@ function handleBranchQuestion(
         if (!newTabsMap.has(userNode.id)) {
           newTabsMap.set(userNode.id, []);
         }
-        // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+        // oxlint-disable-next-line typescript/no-non-null-assertion
         newTabsMap.get(userNode.id)!.push(newContainer.id);
       });
       if (!newTabsMap.has(parentAssistant.id)) {
         newTabsMap.set(parentAssistant.id, []);
       }
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+      // oxlint-disable-next-line typescript/no-non-null-assertion
       newTabsMap.get(parentAssistant.id)!.push(newContainer.id);
     }
     // 7. 构建新路径
@@ -501,14 +501,14 @@ function handleMergeQuestion(
       if (!newTabsMap.has(assistant.id)) {
         newTabsMap.set(assistant.id, []);
       }
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+      // oxlint-disable-next-line typescript/no-non-null-assertion
       newTabsMap.get(assistant.id)!.push(newContainer.id);
     }
     // 为 user 消息添加映射
     if (!newTabsMap.has(userMessage.id)) {
       newTabsMap.set(userMessage.id, []);
     }
-    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+    // oxlint-disable-next-line typescript/no-non-null-assertion
     newTabsMap.get(userMessage.id)!.push(newContainer.id);
     // 7. 构建新路径
     // 合并提问时，选择第一个父 assistant 作为主路径

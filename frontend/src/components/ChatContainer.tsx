@@ -474,7 +474,7 @@ const ChatContainerNew: FC<ChatContainerProps> = ({
 
     // 构建所有状态（保留 activeTab）
     buildAllStates(messages, stateRef.current.tabsContainers);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react/exhaustive-deps
   }, [messages, currentDialogueId, buildAllStates]);
 
   // ========================================
@@ -746,7 +746,7 @@ const ChatContainerNew: FC<ChatContainerProps> = ({
     (messageId: string) => {
       if (!messagesContainerRef.current) return;
       scrollCleanupRef.current?.();
-      // eslint-disable-next-line react-hooks/immutability
+      // oxlint-disable-next-line react/immutability
       scrollIntentRef.current = {
         type: 'preserve-position',
         savedScrollTop: messagesContainerRef.current.scrollTop,
@@ -785,10 +785,10 @@ const ChatContainerNew: FC<ChatContainerProps> = ({
   useEffect(() => {
     if (currentDialogueId && path.length > 0) {
       scrollCleanupRef.current?.();
-      // eslint-disable-next-line react-hooks/immutability
+      // oxlint-disable-next-line react/immutability
       scrollIntentRef.current = { type: 'scroll-to-bottom', delay: 100 };
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react/exhaustive-deps
   }, [currentDialogueId]);
 
   // 新消息加入时设置 scroll-to-bottom intent（path.length 增加 = 新节点）
@@ -805,7 +805,7 @@ const ChatContainerNew: FC<ChatContainerProps> = ({
       !shouldShowWelcome
     ) {
       scrollCleanupRef.current?.();
-      // eslint-disable-next-line react-hooks/immutability
+      // oxlint-disable-next-line react/immutability
       scrollIntentRef.current = { type: 'scroll-to-bottom', delay: 0 };
     }
 
@@ -839,12 +839,12 @@ const ChatContainerNew: FC<ChatContainerProps> = ({
           container.scrollTop = container.scrollHeight - container.clientHeight;
           setIsAtBottom(true);
         }, delay);
-        // eslint-disable-next-line react-hooks/immutability
+        // oxlint-disable-next-line react/immutability
         scrollCleanupRef.current = () => {
           clearTimeout(timerId);
         };
         // 一次性 intent，用完重置
-        // eslint-disable-next-line react-hooks/immutability
+        // oxlint-disable-next-line react/immutability
         scrollIntentRef.current = { type: 'auto' };
         break;
       }
